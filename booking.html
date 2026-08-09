@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Event | [Your Studio Name]</title>
+<meta name="description" content="Book a private Pilates event in San Diego, Orange County, or LA. Share your event details and get a custom quote.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo"><span class="wave">〰</span> [Your Studio Name]</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services &amp; Add-Ons</a></li>
+      <li><a href="booking.html" aria-current="page">Booking</a></li>
+      <li><a href="#book" class="btn btn-primary nav-mobile-cta">Book Now</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#book" class="btn btn-primary">Book Your Event</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== Page hero ===== -->
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Booking</span>
+    <h1>Let's plan your celebration.</h1>
+    <p class="lead">Fill out the form below with your event details and we'll follow up within 1–2 business days with availability and a custom quote.</p>
+  </div>
+  <div class="divider">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,24 C240,60 480,0 720,18 C960,36 1200,66 1440,24 L1440,60 L0,60 Z" fill="#FBFDFE"></path>
+    </svg>
+  </div>
+</section>
+
+<!-- ===== Booking form ===== -->
+<section id="book">
+  <div class="container" style="max-width:820px;">
+    <div class="note-banner" style="margin-bottom:36px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;color:var(--color-primary-dark)"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <p style="margin:0">Based in <strong>San Diego</strong>. Also available in Orange County and Los Angeles with an added travel fee — just note your location below.</p>
+    </div>
+
+    <form id="booking-form" name="booking-inquiry" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="booking-inquiry">
+      <p class="honeypot-field">
+        <label>Don't fill this out if you're human: <input name="bot-field"></label>
+      </p>
+
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="name">Full Name <span class="req">*</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="form-field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </div>
+        <div class="form-field">
+          <label for="event-type">Event Type <span class="req">*</span></label>
+          <select id="event-type" name="event_type" required>
+            <option value="" disabled selected>Select an event type</option>
+            <option value="Birthday">Birthday Celebration</option>
+            <option value="Bachelorette">Bachelorette Party</option>
+            <option value="Girls Trip / Reunion">Girls' Trip / Reunion</option>
+            <option value="Corporate / Team Wellness">Corporate / Team Wellness</option>
+            <option value="Other">Other / Custom</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="preferred_date">
+        </div>
+        <div class="form-field">
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="preferred_time">
+        </div>
+        <div class="form-field">
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guest_count" min="1" placeholder="e.g. 10">
+        </div>
+        <div class="form-field">
+          <label for="location">Event Location <span class="req">*</span></label>
+          <select id="location" name="location" required>
+            <option value="" disabled selected>Select a location</option>
+            <option value="San Diego">San Diego</option>
+            <option value="Orange County">Orange County (+travel fee)</option>
+            <option value="Los Angeles">Los Angeles (+travel fee)</option>
+            <option value="Other">Other — tell us below</option>
+          </select>
+        </div>
+
+        <div class="form-field full">
+          <label>Add-Ons You're Interested In</label>
+          <div class="checkbox-grid">
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Mimosa Bar"> Mimosa &amp; Juice Bar</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Custom Playlist"> Custom Playlist &amp; Theme</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Photography"> Photography Package</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Matching Kits"> Matching Pilates Kits</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Florals & Styling"> Florals &amp; Backdrop Styling</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Extended Stretch"> Extended Cooldown &amp; Stretch</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Venue Coordination"> Venue Coordination</label>
+            <label class="checkbox-item"><input type="checkbox" name="addons" value="Not sure yet"> Not sure yet</label>
+          </div>
+        </div>
+
+        <div class="form-field full">
+          <label for="message">Tell Us About Your Event</label>
+          <textarea id="message" name="message" placeholder="Occasion, group experience level, venue, vision — anything that helps us plan!"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block" style="margin-top:26px;">Send Inquiry</button>
+      <p class="form-note text-center">We typically respond within 1–2 business days with availability and a custom quote.</p>
+      <div id="form-status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Direct contact ===== -->
+<section class="bg-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Prefer to Reach Out Directly?</span>
+      <h2>We'd love to hear from you</h2>
+    </div>
+    <div class="contact-strip">
+      <div class="contact-item">
+        <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+        <h4>Email</h4>
+        <a href="mailto:liam.mccue.24@gmail.com">liam.mccue.24@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div>
+        <h4>Phone</h4>
+        <a href="tel:+10000000000">[Your Phone Number]</a>
+      </div>
+      <div class="contact-item">
+        <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+        <h4>Instagram</h4>
+        <a href="#">[@yourhandle]</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section>
+  <div class="container" style="max-width:760px;">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Good to know</h2>
+    </div>
+
+    <details class="faq-item" open>
+      <summary>Do I need Pilates experience to book?</summary>
+      <p>Not at all! Every session is designed to be beginner-friendly and is adapted live based on your group's experience level. Whether it's everyone's first class or a mix of levels, we'll make sure it feels approachable and fun.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Is a deposit required to book?</summary>
+      <p>[Add your deposit policy here — e.g. amount, percentage, and when it's due to secure a date.]</p>
+    </details>
+    <details class="faq-item">
+      <summary>What's your cancellation policy?</summary>
+      <p>[Add your cancellation and rescheduling policy here, including any applicable timeframes or fees.]</p>
+    </details>
+    <details class="faq-item">
+      <summary>What should guests wear or bring?</summary>
+      <p>Comfortable workout attire and socks (grip socks recommended, but not required). Mats and props are provided — guests don't need to bring their own equipment.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What locations do you serve?</summary>
+      <p>We're based in San Diego and serve the greater San Diego area as our home base, with availability in Orange County and Los Angeles for an additional travel fee based on distance.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Can the session happen outdoors?</summary>
+      <p>Yes! Beaches, parks, and backyards all work well for a mat Pilates session — just let us know your preferred venue when you inquire so we can plan accordingly.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">〰 [Your Studio Name]</div>
+        <p>Private Pilates experiences for birthdays, bachelorettes, and celebrations across San Diego, Orange County &amp; LA.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="mailto:liam.mccue.24@gmail.com" aria-label="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services &amp; Add-Ons</a></li>
+          <li><a href="booking.html">Booking</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Area</h4>
+        <p>San Diego (primary)<br>Orange County (+travel fee)<br>Los Angeles (+travel fee)</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:liam.mccue.24@gmail.com">liam.mccue.24@gmail.com</a></li>
+          <li><a href="tel:+10000000000">[Your Phone Number]</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> [Your Studio Name]. All rights reserved.</span>
+      <span>Site by you, with a little help from Claude 🌊</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
