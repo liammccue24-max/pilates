@@ -22,7 +22,7 @@ Everything below is marked with `[bracketed placeholder text]` in the HTML so it
    - `liam.mccue.24@gmail.com` with your business email (used in the footer, booking page, and `mailto:` links)
    - `[Your Phone Number]` / `tel:+10000000000` with your real phone number
    - `[@yourhandle]` with your Instagram handle
-3. **About page** — fill in your name, certification details (certifying body, year, specialties), and a real bio in `about.html`.
+3. **About page** — fill in your name, training background (where you trained, specialties, years of experience), and a real bio in `about.html`.
 4. **Photos** — the site currently uses soft gradient placeholders (`.photo-placeholder`) instead of real photos. Replace these `<div class="photo-placeholder">...</div>` blocks with `<img>` tags pointing to real photos once you have them (studio shots, event photos, a headshot for About).
 5. **FAQ policies** — in `booking.html`, fill in your actual deposit and cancellation policies (currently placeholder text).
 6. **Pricing** — the site intentionally doesn't list fixed prices (packages vary by group size/location/add-ons). If you'd rather publish set pricing, add it to the package cards in `services.html`.
