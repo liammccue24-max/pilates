@@ -4,18 +4,17 @@
    ========================================================= */
 
 :root {
-  /* Coastal pale-blue palette */
-  --color-bg: #FBFDFE;
-  --color-bg-alt: #EAF3F7;
-  --color-bg-deep: #DCEAF1;
-  --color-primary: #9FC6DB;
-  --color-primary-dark: #5E93AC;
-  --color-accent: #F3E7DE;
-  --color-blush: #EAC9C4;
+  /* Blue, cream & white palette */
+  --color-bg: #FDFDFC;
+  --color-bg-alt: #EAF2F6;
+  --color-bg-deep: #D8E7EE;
+  --color-primary: #94BFD6;
+  --color-primary-dark: #54859F;
+  --color-accent: #F7F5EF;
   --color-text: #2C3A40;
   --color-text-light: #5C6E76;
   --color-white: #FFFFFF;
-  --color-border: #D7E5EC;
+  --color-border: #DCE6EA;
 
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-body: 'Jost', 'Helvetica Neue', Arial, sans-serif;
@@ -396,6 +395,69 @@ section { padding: 88px 0; }
 }
 .package li svg { flex-shrink: 0; margin-top: 3px; color: var(--color-primary-dark); }
 .package .btn { margin-top: auto; }
+
+/* ---------- Customize pills ---------- */
+.pill-label {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 30px;
+}
+.pill-group:last-of-type { margin-bottom: 0; }
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+/* ---------- What's included card ---------- */
+.included-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+.included-card .photo-placeholder {
+  border-radius: 0;
+  aspect-ratio: 4 / 3;
+  box-shadow: none;
+}
+.included-body { padding: 28px 30px; }
+.included-body h4 {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.included-body ul li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  margin-bottom: 10px;
+}
+.included-body ul li:last-child { margin-bottom: 0; }
+.included-body ul li svg { flex-shrink: 0; color: var(--color-primary-dark); }
 
 .addon {
   display: flex;
